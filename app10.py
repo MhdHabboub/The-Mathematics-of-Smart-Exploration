@@ -2,10 +2,7 @@
 DISCLAIMER: This tool is for educational purposes only.
 """
 
-from attr import attributes
 import streamlit as st
-import pandas as pd
-import plotly.graph_objects as go
 
 # ============================================================
 # 1. PAGE CONFIGURATION & STYLING
@@ -439,3 +436,4 @@ st.markdown(
   attribution,
     unsafe_allow_html=True
 )
+
